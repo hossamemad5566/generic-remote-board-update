@@ -9,3 +9,5 @@ Signed firmware files for the Generic IR Remote board. The files are in [Release
 The board checks every file before it installs it: our signature, the board type, and that the number is not older than the one it runs. A file that fails stays out, and the board keeps its firmware.
 
 A release marked **Pre-release** is a test version, signed with test keys. Do not use it on a finished product.
+
+`latest.json` tells the phone app which release is the newest: `release` for finished products, `test` for boards with test keys. It is only a pointer. The board trusts the signature inside the file, not this list.
