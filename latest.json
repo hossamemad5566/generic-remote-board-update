@@ -1,0 +1,14 @@
+{
+ "release": {},
+ "test": {
+  "wroom32e-4mb": {
+   "number": 504,
+   "version": "0.5.2",
+   "url": "https://github.com/hossamemad5566/generic-remote-board-update/releases/download/fw-504-test/wroom32e-4mb-504.bin",
+   "notes": {
+    "en": "Updates start from the app, without a password.",
+    "ar": "التحديث بقى من التطبيق نفسه، من غير باسورد."
+   }
+  }
+ }
+}
