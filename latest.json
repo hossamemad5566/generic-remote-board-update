@@ -2,9 +2,9 @@
  "release": {},
  "test": {
   "wroom32e-4mb": {
-   "number": 514,
-   "version": "0.5.12",
-   "url": "https://github.com/hossamemad5566/generic-remote-board-update/releases/download/fw-514-test/wroom32e-4mb-514.bin",
+   "number": 516,
+   "version": "0.5.14",
+   "url": "https://github.com/hossamemad5566/generic-remote-board-update/releases/download/fw-516-test/wroom32e-4mb-516.bin",
    "notes": {
     "en": "Same functions; tests the update from the app.",
     "ar": "نفس المميزات؛ لتجربة التحديث من التطبيق."
